@@ -1,0 +1,63 @@
+{
+    "name": "coastlogic/syntadox",
+    "description": "Multi-product, multi-version and multi-language documentation package for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "documentation",
+        "docs",
+        "markdown",
+        "knowledge-base"
+    ],
+    "authors": [
+        {
+            "name": "Coastlogic"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-dom": "*",
+        "laravel/framework": "^12.0|^13.0",
+        "league/commonmark": "^2.7"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^4.0|^5.0",
+        "pestphp/pest-plugin-laravel": "^4.0|^5.0"
+    },
+    "autoload": {
+        "files": [
+            "src/Helpers.php"
+        ],
+        "psr-4": {
+            "Syntadox\\Docs\\": "src/",
+            "Syntadox\\Docs\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "pint"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Syntadox\\Docs\\DocsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
