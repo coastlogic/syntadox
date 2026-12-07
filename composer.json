@@ -1,6 +1,6 @@
 {
     "name": "coastlogic/syntadox",
-    "description": "Multi-product, multi-version and multi-language documentation package for Laravel.",
+    "description": "Multi-version and multi-language documentation package for Laravel.",
     "type": "library",
     "license": "MIT",
     "keywords": [
